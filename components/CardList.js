@@ -1,23 +1,24 @@
-import React from 'react';
-import { View, FlatList, StyleSheet, Button, Linking } from 'react-native';
-import CardItem from './CardItem';
+import React from "react";
+import { View, FlatList, StyleSheet, Button, Linking } from "react-native";
+import CardItem from "./CardItem";
 
 // import du JSON local
-import cards from '../data/cards.json';
+import cards from "../data/cards.json";
 
 // export nommé
 export function CardList() {
   const renderItem = ({ item }) => (
-    
     <View>
-        <CardItem
-            title={item.title}
-            description={item.description}
-            image={item.image}
-        />
-        <Button title='CLiquer ici' onPress={()=>Linking.openURL('https://reactnative.dev/')}/>
+      <CardItem
+        title={item.title}
+        description={item.description}
+        image={item.image}
+      />
+      <Button
+        title="CLiquer ici"
+        onPress={() => Linking.openURL("https://reactnative.dev/")}
+      />
     </View>
-    
   );
 
   return (
@@ -34,5 +35,5 @@ export function CardList() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1 }
+  container: { flex: 1 },
 });
